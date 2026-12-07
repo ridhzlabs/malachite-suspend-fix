@@ -1,0 +1,8 @@
+{
+  "id": "malachite_suspend_fix",
+  "updateJson": "https://raw.githubusercontent.com/ridhzlabs/malachite-suspend-fix/main/update.json",
+  "version": "2.1",
+  "versionCode": 3,
+  "zipUrl": "https://github.com/ridhzlabs/malachite-suspend-fix/releases/latest/download/RidhzxLabs-Malachite-Suspend-Fix.zip",
+  "changelog": "https://raw.githubusercontent.com/ridhzlabs/malachite-suspend-fix/main/CHANGELOG.md"
+}

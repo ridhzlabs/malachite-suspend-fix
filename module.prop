@@ -1,0 +1,6 @@
+id=malachite_suspend_fix
+name=RidhzxLabs Malachite Suspend Fix
+version=2.1
+versionCode=3
+author=RidhzxLabs
+description=Forces real kernel s2idle deep sleep on malachite OOS/AOSP ports while keeping WiFi, calls, alarms and push notifications working. Supports KernelSU, APatch and Magisk.
